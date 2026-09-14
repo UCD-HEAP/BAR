@@ -1,0 +1,44 @@
+/*
+**
+**  Swift/XRT light curve for PKS 1413+135.
+**
+**  Data taken from the automatic processing at http://www.swift.psu.edu/monitoring/
+**
+**  When using these data and results in publications, please reference M.C. Stroh & A.D. Falcone 2013, ApJS, 207, 28; arXiv: 1305.4949.
+**
+**  Key:
+**
+**   BinCenter      - Center of time bin (MJD)
+**   BinHW          - One-half of the full time bin size (days)
+**   Rate           - The background subtracted, PSF corrected and pile-up corrected source count rate (cts/s).
+**   RateError      - 1 sigma error in source count rate (cts/s)
+**   FracExp        - Conversion factor between bin size and observing time
+**   Mode           - 0 if in Windowed Timing (WT)
+**                    1 if in Photon Counting (PC)
+**
+**
+**  Upper limits have an error listed as -1.00000.
+**
+*/
+      BinCenter          BinHW           Rate      RateError        FracExp  Mode
+   54182.305325       0.268968        0.02120       -1.00000        0.01287     1
+   54214.678403       0.309741        0.01216        0.00130        0.18581     1
+   55289.483423       0.473443        0.00863        0.00114        0.11932     1
+   58828.520764       0.203531        0.01268        0.00312        0.07996     1
+   58849.925460       0.041180        0.00784        0.00218        0.40608     1
+   58870.220691       0.004270        0.01986       -1.00000        0.98192     1
+   58891.565500       0.174770        0.01099        0.00275        0.06946     1
+   58912.433958       0.402108        0.00554       -1.00000        0.02822     1
+   58934.280395       0.002193        0.03812        0.01214        0.95364     1
+   58937.712921       0.362759        0.01394       -1.00000        0.02194     1
+   58954.342894       0.341087        0.00945       -1.00000        0.02584     1
+   58976.446955       0.079411        0.01601        0.00483        0.07185     1
+   58996.627957       0.342830        0.01587        0.00290        0.04610     1
+   59017.772261       0.099252        0.01146        0.00280        0.12690     1
+   59038.425328       0.303815        0.00733        0.00198        0.05352     1
+   59059.105239       0.066948        0.00647        0.00179        0.25826     1
+   59235.104289       0.009834        0.01300        0.00336        0.97382     1
+   59237.054905       0.038812        0.01021        0.00309        0.24201     1
+   59239.120794       0.042371        0.00466       -1.00000        0.26073     1
+   59592.255064       0.072729        0.01669        0.00301        0.20221     1
+   59593.251042       0.072206        0.00700        0.00202        0.20667     1
